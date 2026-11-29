@@ -654,12 +654,18 @@ export const stats = [
   { value: "3.85", label: "IPK cumlaude" },
 ] as const;
 
-export const teaching = [
-  "Saya pernah menjadi asisten praktikum di Fakultas Ilmu Komputer Universitas Brawijaya pada lima mata kuliah: Pemrograman Dasar, Jaringan Komputer, Administrasi Sistem, Basis Data, dan Rekayasa Perangkat Lunak.",
-  "Peran itu mencakup pendampingan di laboratorium, penjelasan konsep, dan bantuan saat mahasiswa mengerjakan materi serta latihan.",
-  "Saya menyesuaikan penjelasan dengan materi yang sedang dikerjakan, supaya konsepnya jelas sebelum dipraktikkan.",
-  "Latar belakang S1 Pendidikan Teknologi Informasi membuat saya terbiasa menyusun topik teknis secara runtut: dari gagasan, ke contoh, lalu ke latihan, agar mudah diikuti.",
-] as const;
+export const teaching = {
+  intro:
+    "Saya menjadi asisten praktikum di Fakultas Ilmu Komputer Universitas Brawijaya pada lima mata kuliah.",
+  courses: [
+    "Pemrograman Dasar",
+    "Jaringan Komputer",
+    "Administrasi Sistem",
+    "Basis Data",
+    "Rekayasa Perangkat Lunak",
+  ],
+  note: "Gelar S1 Pendidikan Teknologi Informasi membuat peran itu bagian dari pendidikan, bukan pekerjaan terpisah.",
+} as const;
 
 export const education = {
   institution: "Universitas Brawijaya",
@@ -668,7 +674,6 @@ export const education = {
   years: "2015 — 2019",
   gpa: "3.85",
   predicate: "Cumlaude",
-  note: "Pernah memimpin Departemen Keilmuan EMPTI (2018) dan menjadi anggota DPM FILKOM (2017).",
 } as const;
 
 export const certifications = [

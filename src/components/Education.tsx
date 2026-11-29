@@ -134,24 +134,29 @@ export function Education() {
             <h3 className="mt-2 text-2xl font-extrabold">{education.institution}</h3>
             <p className="mt-2 text-sm text-muted">{education.faculty}</p>
             <p className="mt-1 text-sm">{education.program}</p>
+            <p className="mt-4 text-sm font-semibold text-gold">
+              {education.years} · {ui.education.gpaLabel} {education.gpa} ({transcriptSksTotal}{" "}
+              {ui.transcript.sks}) · {education.predicate}
+            </p>
             <SksMiniChart groups={chartGroups} sksLabel={ui.transcript.sks} label={chartLabel} />
-            <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
-              <p className="text-sm font-semibold text-gold">
-                {education.years} · {ui.education.gpaLabel} {education.gpa} ({transcriptSksTotal}{" "}
-                {ui.transcript.sks}) · {education.predicate}
-              </p>
+            <div className="mt-5 flex flex-wrap items-center gap-2">
               <a
                 href="/transkrip"
                 className="inline-flex items-center rounded-full border border-gold/40 px-3 py-1.5 text-xs font-bold text-gold transition-colors hover:bg-gold hover:text-ink"
               >
                 {ui.education.transcript}
               </a>
+              <a
+                href="/transkrip-non-akademik"
+                className="inline-flex items-center rounded-full border border-gold/40 px-3 py-1.5 text-xs font-bold text-gold transition-colors hover:bg-gold hover:text-ink"
+              >
+                {ui.education.nonAcademic}
+              </a>
             </div>
-            <p className="mt-3 text-sm leading-6 text-muted">{education.note}</p>
           </article>
         </Reveal>
         <Reveal className="h-full" delay={80}>
-          <article className="flex h-full flex-col rounded-[1.6rem] bg-night-2 p-7 ring-1 ring-white/5">
+          <article className="h-full rounded-[1.6rem] bg-night-2 p-7 ring-1 ring-white/5">
             <span className="grid h-12 w-12 place-items-center rounded-2xl bg-gold text-ink">
               <BookOpen size={22} strokeWidth={1.8} />
             </span>
@@ -159,11 +164,18 @@ export function Education() {
               {ui.education.teachingKicker}
             </p>
             <h3 className="mt-2 text-2xl font-extrabold">{ui.education.teachingTitle}</h3>
-            <div className="mt-4 flex flex-1 flex-col justify-between gap-3 text-sm leading-7 text-muted">
-              {teaching.map((item) => (
-                <p key={item}>{item}</p>
+            <p className="mt-4 text-sm leading-7 text-muted">{teaching.intro}</p>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {teaching.courses.map((course) => (
+                <li
+                  key={course}
+                  className="rounded-full border border-gold/40 px-3 py-1.5 text-xs font-semibold text-gold"
+                >
+                  {course}
+                </li>
               ))}
-            </div>
+            </ul>
+            <p className="mt-4 text-sm leading-7 text-muted">{teaching.note}</p>
           </article>
         </Reveal>
       </div>

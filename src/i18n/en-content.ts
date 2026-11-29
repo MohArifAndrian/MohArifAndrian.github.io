@@ -334,15 +334,20 @@ export const enProjects: Record<string, ProjectText> = {
 export const enEducation = {
   faculty: "Faculty of Computer Science (FILKOM)",
   program: "B.Ed. in Information Technology Education",
-  note: "Led the EMPTI Academic Department (2018) and served on the FILKOM student council (2017).",
 };
 
-export const enTeaching = [
-  "I was a lab assistant at the Faculty of Computer Science, Universitas Brawijaya, for five courses: Basic Programming, Computer Networks, System Administration, Databases, and Software Engineering.",
-  "That role covered lab mentoring, explaining concepts, and helping students work through the material and exercises.",
-  "I match the explanation to the lab work at hand, so the concept is clear before it is practiced.",
-  "With a bachelor's in Information Technology Education, I am used to laying out technical topics in a clear sequence: from the idea, to an example, then to the exercise, so they are easier to follow.",
-];
+export const enTeaching = {
+  intro:
+    "I was a lab assistant at the Faculty of Computer Science, Universitas Brawijaya, for five courses.",
+  courses: [
+    "Basic Programming",
+    "Computer Networks",
+    "System Administration",
+    "Databases",
+    "Software Engineering",
+  ],
+  note: "A bachelor's in Information Technology Education meant that role was part of the degree, not a separate job.",
+};
 
 export const enCertifications: Record<string, { title?: string; org?: string }> = {
   "Google Sertifikat Analisis Data": {

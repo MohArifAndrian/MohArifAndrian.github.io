@@ -95,9 +95,8 @@ export function buildCopy(locale: Locale) {
       ...education,
       faculty: isEn ? enEducation.faculty : education.faculty,
       program: isEn ? enEducation.program : education.program,
-      note: isEn ? enEducation.note : education.note,
     },
-    teaching: isEn ? enTeaching : [...teaching],
+    teaching: isEn ? enTeaching : teaching,
     certifications: certifications.map((item) => ({
       ...item,
       title: isEn ? (enCertifications[item.title]?.title ?? item.title) : item.title,
