@@ -54,7 +54,7 @@ function SksMiniChart({
       aria-label={label}
       className="mt-5 flex flex-col gap-3 rounded-2xl border border-white/20 px-4 py-3 transition-colors hover:border-gold/50 sm:flex-row sm:items-center sm:gap-4"
     >
-      <svg viewBox="0 0 120 120" className="h-[4.5rem] w-[4.5rem] shrink-0 self-center sm:self-auto" role="img">
+      <svg viewBox="0 0 120 120" className="h-24 w-24 shrink-0 self-center sm:self-auto" role="img">
         <title>{label}</title>
         {slices.map((slice) => {
           const shift = point(0, 0, 3, slice.mid);
@@ -66,6 +66,28 @@ function SksMiniChart({
             />
           );
         })}
+        <text
+          x="60"
+          y="56"
+          textAnchor="middle"
+          fill="#fff8e8"
+          fontSize="16"
+          fontWeight="800"
+          fontFamily="Plus Jakarta Sans, sans-serif"
+        >
+          {transcriptSksTotal}
+        </text>
+        <text
+          x="60"
+          y="68"
+          textAnchor="middle"
+          fill="#fff8e8"
+          fontSize="8"
+          fontWeight="700"
+          fontFamily="Plus Jakarta Sans, sans-serif"
+        >
+          {sksLabel}
+        </text>
       </svg>
       <ul className="grid min-w-0 flex-1 grid-cols-3 gap-x-3">
         {groups.map((group) => (

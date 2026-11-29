@@ -127,6 +127,28 @@ function SksShare({ copy }: { copy: UiCopy["transcript"] }) {
             </g>
           );
         })}
+        <text
+          x={cx}
+          y={cy - 4}
+          textAnchor="middle"
+          fill="#fff8e8"
+          fontSize="28"
+          fontWeight="800"
+          fontFamily="Plus Jakarta Sans, sans-serif"
+        >
+          {transcriptSksTotal}
+        </text>
+        <text
+          x={cx}
+          y={cy + 16}
+          textAnchor="middle"
+          fill="#9db5ad"
+          fontSize="13"
+          fontWeight="700"
+          fontFamily="Plus Jakarta Sans, sans-serif"
+        >
+          {copy.sks}
+        </text>
       </svg>
     </section>
   );
