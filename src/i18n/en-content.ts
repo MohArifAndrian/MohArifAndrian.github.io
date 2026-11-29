@@ -339,8 +339,9 @@ export const enEducation = {
 
 export const enTeaching = [
   "I was a lab assistant at the Faculty of Computer Science, Universitas Brawijaya, for five courses: Basic Programming, Computer Networks, System Administration, Databases, and Software Engineering.",
-  "That role covered lab mentoring, explaining concepts, and helping students work through the material.",
-  "With a background in Information Technology Education, I am used to explaining technical topics in a clear sequence.",
+  "That role covered lab mentoring, explaining concepts, and helping students work through the material and exercises.",
+  "I match the explanation to the lab work at hand, so the concept is clear before it is practiced.",
+  "With a bachelor's in Information Technology Education, I am used to laying out technical topics in a clear sequence: from the idea, to an example, then to the exercise, so they are easier to follow.",
 ];
 
 export const enCertifications: Record<string, { title?: string; org?: string }> = {

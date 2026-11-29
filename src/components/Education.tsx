@@ -123,7 +123,7 @@ export function Education() {
   return (
     <section id="education" className="scroll-mt-24 px-5 py-8 lg:px-8">
       <div className="mx-auto grid max-w-6xl gap-5 md:grid-cols-2">
-        <Reveal>
+        <Reveal className="h-full">
           <article className="h-full rounded-[1.6rem] bg-night-2 p-7 ring-1 ring-white/5">
             <span className="grid h-12 w-12 place-items-center rounded-2xl bg-gold text-ink">
               <GraduationCap size={22} strokeWidth={1.8} />
@@ -150,8 +150,8 @@ export function Education() {
             <p className="mt-3 text-sm leading-6 text-muted">{education.note}</p>
           </article>
         </Reveal>
-        <Reveal delay={80}>
-          <article className="h-full rounded-[1.6rem] bg-night-2 p-7 ring-1 ring-white/5">
+        <Reveal className="h-full" delay={80}>
+          <article className="flex h-full flex-col rounded-[1.6rem] bg-night-2 p-7 ring-1 ring-white/5">
             <span className="grid h-12 w-12 place-items-center rounded-2xl bg-gold text-ink">
               <BookOpen size={22} strokeWidth={1.8} />
             </span>
@@ -159,11 +159,11 @@ export function Education() {
               {ui.education.teachingKicker}
             </p>
             <h3 className="mt-2 text-2xl font-extrabold">{ui.education.teachingTitle}</h3>
-            <ul className="mt-4 space-y-2 text-sm leading-6 text-muted">
+            <div className="mt-4 flex flex-1 flex-col justify-between gap-3 text-sm leading-7 text-muted">
               {teaching.map((item) => (
-                <li key={item}>{item}</li>
+                <p key={item}>{item}</p>
               ))}
-            </ul>
+            </div>
           </article>
         </Reveal>
       </div>

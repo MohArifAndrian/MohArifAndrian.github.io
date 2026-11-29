@@ -656,8 +656,9 @@ export const stats = [
 
 export const teaching = [
   "Saya pernah menjadi asisten praktikum di Fakultas Ilmu Komputer Universitas Brawijaya pada lima mata kuliah: Pemrograman Dasar, Jaringan Komputer, Administrasi Sistem, Basis Data, dan Rekayasa Perangkat Lunak.",
-  "Peran tersebut mencakup pendampingan praktikum, penjelasan konsep, dan bantuan pengerjaan materi kepada mahasiswa.",
-  "Dengan latar belakang S1 Pendidikan Teknologi Informasi, saya terbiasa menyusun penjelasan teknis secara runtut agar mudah dipahami.",
+  "Peran itu mencakup pendampingan di laboratorium, penjelasan konsep, dan bantuan saat mahasiswa mengerjakan materi serta latihan.",
+  "Saya menyesuaikan penjelasan dengan materi yang sedang dikerjakan, supaya konsepnya jelas sebelum dipraktikkan.",
+  "Latar belakang S1 Pendidikan Teknologi Informasi membuat saya terbiasa menyusun topik teknis secara runtut: dari gagasan, ke contoh, lalu ke latihan, agar mudah diikuti.",
 ] as const;
 
 export const education = {
