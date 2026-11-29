@@ -14,7 +14,7 @@ export function Header({ active }: HeaderProps) {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-night/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center gap-4 px-5 py-4 lg:px-8">
-        <a href="#home" className="flex items-center gap-2 font-extrabold tracking-tight">
+        <a href="/#home" className="flex items-center gap-2 font-extrabold tracking-tight">
           <span className="grid h-10 min-w-10 place-items-center rounded-xl bg-gold px-1.5 text-[11px] font-extrabold tracking-tight text-ink">
             {profile.initials}
           </span>
@@ -25,7 +25,7 @@ export function Header({ active }: HeaderProps) {
           {navItems.map((item) => (
             <a
               key={item.id}
-              href={`#${item.id}`}
+              href={`/#${item.id}`}
               className={`transition-colors ${
                 active === item.id ? "text-gold" : "text-white/80 hover:text-gold"
               }`}
@@ -44,7 +44,7 @@ export function Header({ active }: HeaderProps) {
             {ui.downloadCv}
           </a>
           <a
-            href="#contact"
+            href="/#contact"
             className="gold-btn hidden whitespace-nowrap px-3.5 py-1.5 text-xs sm:inline-flex"
           >
             {ui.contactMe}
@@ -67,7 +67,7 @@ export function Header({ active }: HeaderProps) {
             {navItems.map((item) => (
               <li key={item.id}>
                 <a
-                  href={`#${item.id}`}
+                  href={`/#${item.id}`}
                   className={`block rounded-lg px-3 py-2 text-sm font-medium ${
                     active === item.id ? "bg-gold text-ink" : "text-white/85 hover:bg-white/5"
                   }`}
