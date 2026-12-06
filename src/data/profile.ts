@@ -321,47 +321,23 @@ export const sisiProjects: Project[] = [
   {
     name: "CRM Retail SMIG",
     description:
-      "Pengembangan sistem Customer Relationship Management (CRM) Retail untuk Semen Indonesia Group.",
+      "Pengembangan sistem Customer Relationship Management (CRM) Retail untuk Semen Indonesia Group sebagai sistem internal. CRM ini dibangun dengan PHP dan Oracle agar data pelanggan ritel dan proses penjualan dapat dikelola secara terpusat di tingkat grup. Pengelolaan hubungan pelanggan ritel perlu diseragamkan antar unit operasional. Sistem membantu tim mencatat, memantau, dan mengelola pelanggan serta alur ritel dalam satu platform internal yang konsisten untuk kebutuhan SMIG.",
     stack: ["PHP", "Oracle"],
     url: null,
-    caseStudy: {
-      problem:
-        "Pengelolaan hubungan pelanggan ritel SMIG perlu diseragamkan di tingkat grup.",
-      contribution:
-        "Mengembangkan CRM Retail pada PHP dan Oracle untuk kebutuhan operasional Semen Indonesia Group.",
-      outcome:
-        "Data pelanggan dan proses ritel dapat dikelola secara terpusat pada sistem internal.",
-    },
   },
   {
     name: "MSC — PT Solusi Bangun Indonesia",
     description:
-      "Pengembangan sistem Marketing & Supply Chain (MSC) di PT Solusi Bangun Indonesia.",
+      "Pengembangan sistem Marketing & Supply Chain (MSC) di PT Solusi Bangun Indonesia menggunakan PHP dan Oracle. Sistem internal ini menyatukan proses pemasaran dan rantai pasok agar data operasional lebih mudah dikelola dan dipantau. Alur pemasaran dan pasokan yang sebelumnya berjalan terpisah dapat dilihat dalam satu layanan terintegrasi. MSC mendukung operasional perusahaan dalam memonitor aktivitas pemasaran, distribusi, dan data terkait rantai pasok secara terstruktur.",
     stack: ["PHP", "Oracle"],
     url: null,
-    caseStudy: {
-      problem:
-        "Proses pemasaran dan rantai pasok perlu disatukan agar data operasional lebih mudah dikelola.",
-      contribution:
-        "Mengembangkan sistem Marketing & Supply Chain pada PHP dan Oracle untuk PT Solusi Bangun Indonesia.",
-      outcome:
-        "Alur pemasaran dan pasokan dapat dipantau dalam sistem internal yang terintegrasi.",
-    },
   },
   {
     name: "E-DEMS",
     description:
-      "Implementasi Electronic Design Engineering Management Systems (E-DEMS) untuk layanan SMIG Jasa.",
+      "Implementasi Electronic Design Engineering Management Systems (E-DEMS) untuk layanan SMIG Jasa pada PHP dan Oracle. Sistem internal ini mendokumentasikan pengelolaan rekayasa dan desain secara elektronik agar dokumen dan proses lebih mudah ditelusuri. Tim engineering dapat mengelola dokumen desain, alur kerja, dan proses terkait dalam satu platform tanpa bergantung pada pencatatan yang tersebar. E-DEMS menata dokumentasi desain engineering secara terpusat untuk operasional jasa SMIG.",
     stack: ["PHP", "Oracle"],
     url: null,
-    caseStudy: {
-      problem:
-        "Pengelolaan rekayasa dan desain perlu terdokumentasi secara elektronik agar lebih mudah ditelusuri.",
-      contribution:
-        "Mengimplementasikan E-DEMS pada PHP dan Oracle untuk layanan SMIG Jasa.",
-      outcome:
-        "Dokumen dan proses desain engineering dapat dikelola dalam sistem internal.",
-    },
   },
   {
     name: "Quality Management",

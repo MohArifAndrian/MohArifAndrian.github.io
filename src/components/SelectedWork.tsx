@@ -163,7 +163,7 @@ export function SelectedWork() {
           <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {sisi.slice(0, 3).map((project, index) => (
               <Reveal key={project.name} delay={index * 50}>
-                <Card project={project} index={index} labels={labels} />
+                <Card project={project} index={index} labels={labels} showCaseStudy={false} />
               </Reveal>
             ))}
           </div>

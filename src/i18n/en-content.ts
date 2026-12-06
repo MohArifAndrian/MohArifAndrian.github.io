@@ -123,35 +123,15 @@ export const enProjects: Record<string, ProjectText> = {
   },
   "CRM Retail SMIG": {
     description:
-      "Retail Customer Relationship Management (CRM) system for Semen Indonesia Group.",
-    caseStudy: {
-      problem: "Retail customer management at SMIG needed to be standardized at group level.",
-      contribution:
-        "Built Retail CRM on PHP and Oracle for Semen Indonesia Group operations.",
-      outcome: "Customer data and retail processes can be managed centrally on the internal system.",
-    },
+      "Retail Customer Relationship Management (CRM) for Semen Indonesia Group, delivered as an internal system. It was built on PHP and Oracle so retail customer data and sales processes can be managed centrally at group level. Retail customer management needed to be standardized across operating units. The system helps teams record, monitor, and manage customers and retail flows in one consistent internal platform for SMIG operations.",
   },
   "MSC — PT Solusi Bangun Indonesia": {
     description:
-      "Marketing & Supply Chain (MSC) system at PT Solusi Bangun Indonesia.",
-    caseStudy: {
-      problem:
-        "Marketing and supply-chain processes needed to be unified so operational data was easier to manage.",
-      contribution:
-        "Built a Marketing & Supply Chain system on PHP and Oracle for PT Solusi Bangun Indonesia.",
-      outcome:
-        "Marketing and supply flows can be monitored in one integrated internal system.",
-    },
+      "A Marketing & Supply Chain (MSC) system for PT Solusi Bangun Indonesia on PHP and Oracle. This internal application unifies marketing and supply-chain processes so operational data is easier to manage and monitor. Marketing and supply flows that used to run separately can be viewed in one integrated service. MSC supports the company’s operations in tracking marketing activity, distribution, and related supply-chain data in a structured way.",
   },
   "E-DEMS": {
     description:
-      "Electronic Design Engineering Management Systems (E-DEMS) for SMIG Jasa services.",
-    caseStudy: {
-      problem:
-        "Engineering and design work needed electronic documentation so it was easier to trace.",
-      contribution: "Implemented E-DEMS on PHP and Oracle for SMIG Jasa services.",
-      outcome: "Engineering design documents and processes can be managed in the internal system.",
-    },
+      "Electronic Design Engineering Management Systems (E-DEMS) for SMIG Jasa services, implemented on PHP and Oracle. This internal system documents engineering and design work electronically so documents and processes are easier to trace. Engineering teams can manage design documents, workflows, and related processes in one platform instead of scattered records. E-DEMS centralizes engineering design documentation for SMIG Jasa operations.",
   },
   "Quality Management": {
     description: "Quality Management feature development on the SMIG Jasa system.",
