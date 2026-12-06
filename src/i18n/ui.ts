@@ -10,6 +10,12 @@ export const ui = {
     language: "Bahasa",
     indonesia: "Indonesia",
     english: "English",
+    a11y: {
+      mainNav: "Navigasi utama",
+      opensInNewTab: " (buka di tab baru)",
+      formInvalid: "Periksa kembali kolom yang wajib diisi.",
+      required: "wajib",
+    },
     documentTitle: "Moh. Arif Andrian — Software Engineer",
     metaDescription:
       "Moh. Arif Andrian, software engineer dan backend developer berpengalaman 7+ tahun. Portofolio, integrasi sistem, API, cloud infrastructure, dan konsultan IT.",
@@ -151,6 +157,8 @@ export const ui = {
       visitorsNote:
         "Perkiraan jumlah kunjungan ke situs ini; dihitung sekali per kunjungan baru (perangkat atau tab browser).",
       visitorsUnavailable: "—",
+      formHint:
+        "Isi semua kolom bertanda *. Tombol Kirim akan membuka aplikasi email Anda dengan isi pesan ini.",
     },
     stats: {
       experience: "Tahun pengalaman",
@@ -168,6 +176,12 @@ export const ui = {
     language: "Language",
     indonesia: "Indonesia",
     english: "English",
+    a11y: {
+      mainNav: "Main navigation",
+      opensInNewTab: " (opens in new tab)",
+      formInvalid: "Please check the required fields.",
+      required: "required",
+    },
     documentTitle: "Moh. Arif Andrian — Software Engineer",
     metaDescription:
       "Moh. Arif Andrian, software engineer and backend developer with 7+ years of experience. Portfolio, system integration, APIs, cloud infrastructure, and IT consulting.",
@@ -309,6 +323,8 @@ export const ui = {
       visitorsNote:
         "Approximate number of visits to this site; each new visit is counted once per device or browser tab.",
       visitorsUnavailable: "—",
+      formHint:
+        "Fill in all fields marked *. Send opens your email app with this message ready to go.",
     },
     stats: {
       experience: "Years of experience",

@@ -1,5 +1,5 @@
 import { Menu, X } from "lucide-react";
-import { useState } from "react";
+import { useId, useState } from "react";
 import { useCopy } from "../i18n/useCopy";
 import { LanguageSwitch } from "./LanguageSwitch";
 
@@ -10,6 +10,7 @@ type HeaderProps = {
 export function Header({ active }: HeaderProps) {
   const [open, setOpen] = useState(false);
   const { ui, navItems, profile } = useCopy();
+  const mobileNavId = useId();
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-night/90 backdrop-blur-md">
@@ -21,13 +22,17 @@ export function Header({ active }: HeaderProps) {
           <span className="hidden sm:inline">{profile.name}</span>
         </a>
 
-        <nav className="hidden flex-1 items-center justify-center gap-5 text-[12px] font-semibold uppercase tracking-[0.14em] lg:flex">
+        <nav
+          className="hidden flex-1 items-center justify-center gap-5 text-[12px] font-semibold uppercase tracking-[0.14em] lg:flex"
+          aria-label={ui.a11y.mainNav}
+        >
           {navItems.map((item) => (
             <a
               key={item.id}
               href={`/#${item.id}`}
+              aria-current={active === item.id ? "page" : undefined}
               className={`transition-colors ${
-                active === item.id ? "text-gold" : "text-white/80 hover:text-gold"
+                active === item.id ? "text-gold" : "text-white/90 hover:text-gold"
               }`}
             >
               {item.label}
@@ -54,22 +59,29 @@ export function Header({ active }: HeaderProps) {
             type="button"
             className="grid h-10 w-10 place-items-center rounded-xl border border-white/10 lg:hidden"
             aria-label={open ? ui.closeMenu : ui.openMenu}
+            aria-expanded={open}
+            aria-controls={mobileNavId}
             onClick={() => setOpen((value) => !value)}
           >
-            {open ? <X size={18} /> : <Menu size={18} />}
+            {open ? <X size={18} aria-hidden="true" /> : <Menu size={18} aria-hidden="true" />}
           </button>
         </div>
       </div>
 
       {open ? (
-        <nav className="border-t border-white/5 bg-night px-5 py-4 lg:hidden">
+        <nav
+          id={mobileNavId}
+          className="border-t border-white/5 bg-night px-5 py-4 lg:hidden"
+          aria-label={ui.a11y.mainNav}
+        >
           <ul className="space-y-1">
             {navItems.map((item) => (
               <li key={item.id}>
                 <a
                   href={`/#${item.id}`}
+                  aria-current={active === item.id ? "page" : undefined}
                   className={`block rounded-lg px-3 py-2 text-sm font-medium ${
-                    active === item.id ? "bg-gold text-ink" : "text-white/85 hover:bg-white/5"
+                    active === item.id ? "bg-gold text-ink" : "text-white/90 hover:bg-white/5"
                   }`}
                   onClick={() => setOpen(false)}
                 >

@@ -10,7 +10,7 @@
   --color-cream: #fff8e8;
   --color-ink: #07241e;
   --color-white: #ffffff;
-  --color-muted: #9db5ad;
+  --color-muted: #b0c9c1;
   --color-line: #1d4a40;
 }
 
@@ -188,6 +188,11 @@ html.has-gold-cursor select {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  html.has-gold-cursor,
+  html.has-gold-cursor * {
+    cursor: auto !important;
   }
 
   .reveal,

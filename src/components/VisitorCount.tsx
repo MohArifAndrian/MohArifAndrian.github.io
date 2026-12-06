@@ -37,7 +37,11 @@ async function fetchViaCounterApi(): Promise<number | null> {
   return json.data?.up_count ?? null;
 }
 
-export function VisitorCount() {
+type VisitorCountProps = {
+  className?: string;
+};
+
+export function VisitorCount({ className }: VisitorCountProps) {
   const { ui, locale } = useCopy();
   const labels = ui.contact;
   const [count, setCount] = useState<number | null>(null);
@@ -104,7 +108,11 @@ export function VisitorCount() {
         : null;
 
   return (
-    <article className="rounded-[1.6rem] bg-night-2 p-7 ring-1 ring-white/5">
+    <article
+      className={["rounded-[1.6rem] bg-night-2 p-7 ring-1 ring-white/5", className]
+        .filter(Boolean)
+        .join(" ")}
+    >
       <div className="flex items-start gap-3">
         <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-gold/15 text-gold">
           <Users size={20} strokeWidth={1.8} />

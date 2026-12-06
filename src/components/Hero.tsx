@@ -21,7 +21,7 @@ export function Hero() {
             <br className="sm:hidden" />
             <span className="text-gold">{profile.headline[1]}</span>
           </span>
-          <span className="mx-auto mt-4 block max-w-3xl text-[clamp(0.8rem,1.7vw,1.05rem)] font-semibold leading-relaxed tracking-wide text-white/75">
+          <span className="mx-auto mt-4 block max-w-3xl text-[clamp(0.8rem,1.7vw,1.05rem)] font-semibold leading-relaxed tracking-wide text-muted">
             {profile.headline[2].split(" • ").map((part, index, parts) => (
               <span key={part}>
                 <span className="whitespace-nowrap">{part}</span>

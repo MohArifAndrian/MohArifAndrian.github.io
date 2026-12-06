@@ -11,6 +11,7 @@ import {
 import { useLanguage } from "../i18n/LanguageProvider";
 import { useCopy } from "../i18n/useCopy";
 import type { UiCopy } from "../i18n/ui";
+import { EXTERNAL_LINK_REL, OpensInNewTab } from "./OpensInNewTab";
 import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
 
@@ -80,7 +81,7 @@ function Card({
           {String(index + 1).padStart(2, "0")}
         </span>
         {project.url ? (
-          <ArrowUpRight size={16} className="text-gold" />
+          <ArrowUpRight size={16} className="text-gold" aria-hidden="true" />
         ) : (
           <span className="text-[10px] font-semibold uppercase tracking-wider text-muted">
             {labels.internal}
@@ -105,8 +106,9 @@ function Card({
 
   if (project.url) {
     return (
-      <a href={project.url} target="_blank" rel="noreferrer" className={className}>
+      <a href={project.url} target="_blank" rel={EXTERNAL_LINK_REL} className={className}>
         {inner}
+        <OpensInNewTab />
       </a>
     );
   }
@@ -299,7 +301,7 @@ function ProjectThumbnailList({ projects }: { projects: Project[] }) {
             <div className="min-w-0 flex-1">
               <span className="inline-flex items-center gap-2 text-lg font-extrabold">
                 {project.name}
-                {project.url ? <ArrowUpRight size={16} className="text-gold" /> : null}
+                {project.url ? <ArrowUpRight size={16} className="text-gold" aria-hidden="true" /> : null}
               </span>
               <p className="mt-2 line-clamp-3 text-sm leading-6 text-muted">
                 {project.description}
@@ -320,10 +322,11 @@ function ProjectThumbnailList({ projects }: { projects: Project[] }) {
               <a
                 href={project.url}
                 target="_blank"
-                rel="noreferrer"
+                rel={EXTERNAL_LINK_REL}
                 className={`${className} block transition-colors hover:bg-white/[0.03]`}
               >
                 {body}
+                <OpensInNewTab />
               </a>
             ) : (
               <div className={className}>{body}</div>
@@ -344,7 +347,7 @@ function ProjectList({ projects }: { projects: Project[] }) {
             <div className="min-w-0 flex-1">
               <span className="inline-flex items-center gap-2 font-bold">
                 {project.name}
-                {project.url ? <ArrowUpRight size={14} className="text-gold" /> : null}
+                {project.url ? <ArrowUpRight size={14} className="text-gold" aria-hidden="true" /> : null}
               </span>
               <p className="mt-1 text-sm leading-6 text-muted">{project.description}</p>
             </div>
@@ -363,10 +366,11 @@ function ProjectList({ projects }: { projects: Project[] }) {
               <a
                 href={project.url}
                 target="_blank"
-                rel="noreferrer"
+                rel={EXTERNAL_LINK_REL}
                 className={`${className} transition-colors hover:bg-white/5`}
               >
                 {inner}
+                <OpensInNewTab />
               </a>
             ) : (
               <div className={className}>{inner}</div>
