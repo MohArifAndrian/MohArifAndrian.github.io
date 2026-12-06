@@ -262,6 +262,8 @@ export type Project = {
   stack: string[];
   url: string | null;
   featured?: boolean;
+  thumbnail?: string;
+  thumbnailAlt?: string;
   org?: string;
   fullWidth?: boolean;
   caseStudy?: {
@@ -279,34 +281,8 @@ export const glodingProjects: Project[] = [
     stack: ["Node.js", "React.js", "AWS", "OpenAI", "Gemini"],
     url: "https://tonookashoten.com",
     featured: true,
-  },
-  {
-    name: "DRAMATIC CAREERS",
-    description:
-      "Aplikasi web untuk mencari pekerjaan dan magang bagi profesional. Pengguna masuk dengan Google OAuth sehingga tidak perlu membuat akun baru terlebih dahulu, yang sering menghambat proses pencarian. Platform ini mengintegrasikan autentikasi dan layanan API di Google Cloud Platform agar lowongan dan alur masuk dapat diakses setelah login, dengan pengalaman yang lebih sederhana bagi pencari kerja dan magang.",
-    stack: ["Google OAuth", "GCP", "API"],
-    url: "https://dramatic.careers",
-  },
-  {
-    name: "SPORTIC",
-    description:
-      "Platform keanggotaan yang menyatukan registrasi, verifikasi email, dasbor anggota, dan pengelolaan poin dalam satu layanan. Anggota dapat mendaftar, menyelesaikan verifikasi, masuk ke dasbor, serta memantau poin melalui antarmuka dan REST API yang mendukung operasional harian. Tujuannya agar data keanggotaan, status verifikasi, dan poin tidak tersebar di beberapa alat, melainkan dapat dipantau dari satu tempat.",
-    stack: ["JavaScript", "REST API"],
-    url: "https://sportic.pro",
-  },
-  {
-    name: "MAHASU",
-    description:
-      "Sistem CRM untuk program pelatihan peningkatan keterampilan orang tua. CRM dan REST API menata data peserta, aktivitas program, dan informasi pelatihan yang sebelumnya sulit dipantau secara utuh karena tersebar. Tim program dapat mengelola peserta, aktivitas, dan informasi terkait dalam satu sistem berbasis backend dan basis data, sehingga operasional pelatihan lebih terstruktur tanpa mengubah sifat program sebagai layanan untuk orang tua.",
-    stack: ["CRM", "Backend Development", "REST API", "Database"],
-    url: "https://parents.kmahasu.com/",
-  },
-  {
-    name: "SHASHUSHO",
-    description:
-      "Pengembangan dan optimalisasi sistem kursus penulisan tangan agar pengelolaan email, pemrosesan gambar, dan layanan operasional berjalan lebih efisien dalam satu alur. Sebelumnya bagian-bagian itu berjalan terpisah dan menghambat operasional kursus. Sistem dibangun dan disesuaikan pada Java, AWS, dan Amazon SES supaya komunikasi email, pemrosesan gambar, dan layanan kursus lebih terintegrasi dan lebih mudah dipelihara untuk tim operasional.",
-    stack: ["Java", "AWS", "SES"],
-    url: "http://shashusho.com/",
+    thumbnail: "/projects/tonookashoten.webp",
+    thumbnailAlt: "Cuplikan antarmuka Tonookashoten",
   },
   {
     name: "OTSUKA",
@@ -314,6 +290,44 @@ export const glodingProjects: Project[] = [
       "Aplikasi kesehatan digital yang terintegrasi dengan ekosistem Docomo, dengan REST API pada Node.js dan antarmuka React serta Next.js. Fitur mencakup pemeriksaan kesehatan, pemeriksaan fisik, latihan, saran makan dan kesehatan, program perbaikan, serta avatar AI sebagai pendamping pengguna. Pengembangan ini menyatukan alur tersebut dalam satu aplikasi agar pengguna dapat mengakses pendampingan kesehatan digital tanpa berpindah antar layanan yang terpisah.",
     stack: ["Node.js", "React.js", "Next.js", "REST API"],
     url: "http://olc.training/",
+    thumbnail: "/projects/otsuka.webp",
+    thumbnailAlt: "Cuplikan aplikasi kesehatan OTSUKA",
+  },
+  {
+    name: "DRAMATIC CAREERS",
+    description:
+      "Aplikasi web untuk mencari pekerjaan dan magang bagi profesional. Pengguna masuk dengan Google OAuth sehingga tidak perlu membuat akun baru terlebih dahulu, yang sering menghambat proses pencarian. Platform ini mengintegrasikan autentikasi dan layanan API di Google Cloud Platform agar lowongan dan alur masuk dapat diakses setelah login, dengan pengalaman yang lebih sederhana bagi pencari kerja dan magang.",
+    stack: ["Google OAuth", "GCP", "API"],
+    url: "https://dramatic.careers",
+    thumbnail: "/projects/dramatic-careers.webp",
+    thumbnailAlt: "Cuplikan halaman Dramatic Careers",
+  },
+  {
+    name: "MAHASU",
+    description:
+      "MAHASU (kmahasu) adalah layanan kursus skill-up untuk orang tua di Jepang yang membantu mereka menjadi figur “orang tua yang dikagumi”—memahami tantangan mengasuh, menumbuhkan potensi anak, serta mempraktikkan keterampilan komunikasi dan saling membantu dalam keluarga. Melalui situs web, keluarga mengenal pendekatan program, mengikuti materi praktis, dan menghubungi layanan bila perlu. CRM dan REST API pada backend beserta basis data menata data peserta, aktivitas program, dan informasi kursus agar tim program dapat mengoperasikan layanan parenting secara terstruktur dari satu sistem.",
+    stack: ["CRM", "Backend Development", "REST API", "Database"],
+    url: "https://parents.kmahasu.com/",
+    thumbnail: "/projects/mahasu.webp",
+    thumbnailAlt: "Cuplikan layanan MAHASU untuk orang tua",
+  },
+  {
+    name: "SPORTIC",
+    description:
+      "SPORTICS adalah platform pelatihan dan coaching olahraga yang menggabungkan sesi online dan tatap muka, menghubungkan atlet serta pengguna fitness dengan pelatih profesional. Melalui situs web dan aplikasi mobile, pengguna dapat mengikuti rencana latihan yang dipersonalisasi, memanfaatkan konten video untuk panduan gerakan, serta memulai lewat konseling. Antarmuka web dan REST API berbasis JavaScript mendukung registrasi anggota, verifikasi akun, dasbor, serta pengelolaan poin dan data operasional agar layanan coaching hybrid berjalan terintegrasi dalam satu ekosistem digital.",
+    stack: ["JavaScript", "REST API"],
+    url: "https://sportic.pro",
+    thumbnail: "/projects/sportic.webp",
+    thumbnailAlt: "Cuplikan landing SPORTICS",
+  },
+  {
+    name: "SHASHUSHO",
+    description:
+      "Shashusho adalah platform kursus kaligrafi Jepang (shodo) daring yang menghubungkan pengajar dan pelajar tanpa batas wilayah—tempat mereka yang ingin mengajar dan belajar dapat berkumpul dalam satu lingkungan online. Pengajar membuka kelas dan mengelola cabang secara fleksibel; pelajar mencari guru dan gaya yang cocok, belajar lewat perangkat mobile, serta menerima umpan balik lewat Zoom atau pesan dari level pemula hingga mahir. Sistem berbasis Java di AWS, termasuk Amazon SES dan pemrosesan gambar, dioptimalkan agar email, konten tugas, dan layanan operasional kursus berjalan terintegrasi.",
+    stack: ["Java", "AWS", "SES"],
+    url: "http://shashusho.com/",
+    thumbnail: "/projects/shashusho.webp",
+    thumbnailAlt: "Cuplikan platform kaligrafi Shashusho",
   },
 ];
 
@@ -324,13 +338,8 @@ export const sisiProjects: Project[] = [
       "Pengembangan sistem Customer Relationship Management (CRM) Retail untuk Semen Indonesia Group sebagai sistem internal. CRM ini dibangun dengan PHP dan Oracle agar data pelanggan ritel dan proses penjualan dapat dikelola secara terpusat di tingkat grup. Pengelolaan hubungan pelanggan ritel perlu diseragamkan antar unit operasional. Sistem membantu tim mencatat, memantau, dan mengelola pelanggan serta alur ritel dalam satu platform internal yang konsisten untuk kebutuhan SMIG.",
     stack: ["PHP", "Oracle"],
     url: null,
-  },
-  {
-    name: "MSC — PT Solusi Bangun Indonesia",
-    description:
-      "Pengembangan sistem Marketing & Supply Chain (MSC) di PT Solusi Bangun Indonesia menggunakan PHP dan Oracle. Sistem internal ini menyatukan proses pemasaran dan rantai pasok agar data operasional lebih mudah dikelola dan dipantau. Alur pemasaran dan pasokan yang sebelumnya berjalan terpisah dapat dilihat dalam satu layanan terintegrasi. MSC mendukung operasional perusahaan dalam memonitor aktivitas pemasaran, distribusi, dan data terkait rantai pasok secara terstruktur.",
-    stack: ["PHP", "Oracle"],
-    url: null,
+    thumbnail: "/projects/crm-retail-smig.webp",
+    thumbnailAlt: "Mockup dasbor CRM Retail SMIG berbahasa Indonesia",
   },
   {
     name: "E-DEMS",
@@ -338,20 +347,35 @@ export const sisiProjects: Project[] = [
       "Implementasi Electronic Design Engineering Management Systems (E-DEMS) untuk layanan SMIG Jasa pada PHP dan Oracle. Sistem internal ini mendokumentasikan pengelolaan rekayasa dan desain secara elektronik agar dokumen dan proses lebih mudah ditelusuri. Tim engineering dapat mengelola dokumen desain, alur kerja, dan proses terkait dalam satu platform tanpa bergantung pada pencatatan yang tersebar. E-DEMS menata dokumentasi desain engineering secara terpusat untuk operasional jasa SMIG.",
     stack: ["PHP", "Oracle"],
     url: null,
+    thumbnail: "/projects/e-dems.webp",
+    thumbnailAlt: "Mockup dasbor E-DEMS rekayasa desain berbahasa Indonesia",
+  },
+  {
+    name: "MSC — PT SBI",
+    description:
+      "Pengembangan sistem Marketing & Supply Chain (MSC) di PT Solusi Bangun Indonesia (PT SBI) menggunakan PHP dan Oracle. Sistem internal ini menyatukan proses pemasaran dan rantai pasok agar data operasional lebih mudah dikelola dan dipantau. Alur pemasaran dan pasokan yang sebelumnya berjalan terpisah dapat dilihat dalam satu layanan terintegrasi. MSC mendukung operasional perusahaan dalam memonitor aktivitas pemasaran, distribusi, dan data terkait rantai pasok secara terstruktur.",
+    stack: ["PHP", "Oracle"],
+    url: null,
+    thumbnail: "/projects/msc-sbi.webp",
+    thumbnailAlt: "Mockup dasbor MSC pemasaran dan rantai pasok berbahasa Indonesia",
   },
   {
     name: "Quality Management",
     description:
-      "Implementasi pengembangan fitur Quality Management pada sistem SMIG Jasa.",
+      "Pengembangan fitur Quality Management pada sistem SMIG Jasa. Mendukung pencatatan, pemantauan, dan alur quality control layanan engineering secara terintegrasi dengan PHP dan Oracle.",
     stack: ["PHP", "Oracle"],
     url: null,
+    thumbnail: "/projects/quality-management.webp",
+    thumbnailAlt: "Mockup modul Quality Management SMIG Jasa",
   },
   {
     name: "Solusi Anggaran PTPN VI",
     description:
-      "Optimalisasi solusi anggaran untuk PT Perkebunan Nusantara VI.",
+      "Optimalisasi solusi anggaran untuk PT Perkebunan Nusantara VI. Sistem internal PHP dan Oracle untuk perencanaan, monitoring, dan pelaporan anggaran unit perkebunan yang lebih terstruktur.",
     stack: ["PHP", "Oracle"],
     url: null,
+    thumbnail: "/projects/ptpn-vi-budget.webp",
+    thumbnailAlt: "Mockup solusi anggaran PTPN VI",
   },
 ];
 
@@ -359,44 +383,56 @@ export const glodingMoreProjects: Project[] = [
   {
     name: "JHIA",
     description:
-      "Pengembangan sistem terintegrasi untuk mengelola operasional kursus kerajinan tangan dan handwriting, mencakup pengelolaan data peserta, administrasi kursus, serta proses bisnis secara terpusat.",
+      "Sistem terintegrasi operasional kursus kerajinan tangan dan handwriting di Jepang. Data peserta, administrasi kelas, dan proses bisnis dikelola dari satu aplikasi Java dengan JSF, PrimeFaces, dan MySQL.",
     stack: ["Java", "JSF", "PrimeFaces", "MySQL"],
     url: "http://jhia.org/",
+    thumbnail: "/projects/jhia.webp",
+    thumbnailAlt: "Mockup dasbor operasional kursus JHIA",
   },
   {
     name: "AMIMONO",
     description:
-      "Pengembangan platform CMS untuk pengelolaan program kursus handwriting yang terintegrasi dengan fitur e-commerce, memungkinkan pengelolaan konten, informasi kursus, dan transaksi secara efisien.",
+      "Web magazine Jepang tentang merajut (編み物): artikel, komunitas, karya pembaca, dan database benang. CMS WordPress untuk publikasi editorial dan konten yang terhubung ke ekosistem Nihon Vogue.",
     stack: ["PHP", "WordPress", "MySQL", "E-commerce"],
     url: "https://amimono.me/",
+    thumbnail: "/projects/amimono.webp",
+    thumbnailAlt: "Cuplikan web magazine amimono",
   },
   {
     name: "ROCK CHOCOLATE",
     description:
-      "Pengembangan CMS untuk mengelola pesanan dan pengiriman, termasuk membaca dokumen, mencocokkan produk dengan dukungan AI, serta memantau alur operasional dalam satu sistem.",
+      "CMS internal pesanan dan pengiriman cokelat di Jepang. Pembacaan dokumen, pencocokan produk berbantuan AI, dan pemantauan operasional dalam satu alur Node.js, React, Redis, dan OpenAI.",
     stack: ["Node.js", "React.js", "Redis", "OpenAI"],
     url: "https://cms.rock-chocolate.co.jp/login",
+    thumbnail: "/projects/rock-chocolate.webp",
+    thumbnailAlt: "Mockup CMS pesanan Rock Chocolate",
   },
   {
     name: "LIFECARE",
     description:
-      "Pengembangan aplikasi web dan CMS untuk mendukung layanan bagi orang tua, dengan fokus pada pengelolaan konten, informasi layanan, dan data operasional melalui sistem backend terintegrasi.",
+      "Web app dan CMS layanan lansia di platform jijity. Mengelola konten edukasi perawatan, informasi layanan, dan data operasional melalui backend terintegrasi.",
     stack: ["Web Development", "CMS", "Backend Development", "Database"],
     url: "https://cms.jijity.com",
+    thumbnail: "/projects/lifecare.webp",
+    thumbnailAlt: "Mockup CMS layanan LIFECARE",
   },
   {
     name: "UM",
     description:
-      "Platform edukasi hukum Jepang untuk ujian dan soal hukum, terdiri dari CMS berbasis React dan REST API Node.js. Sistem mengelola panduan, berita, dan kasus, serta analisis AI untuk soal pilihan ganda, jawaban singkat, dan esai, termasuk pencarian kemiripan soal historis.",
+      "Platform edukasi hukum Jepang untuk ujian dan latihan soal. CMS React dan API Node.js dengan bank materi, berita, serta analisis AI untuk berbagai tipe soal dan kemiripan soal historis.",
     stack: ["React.js", "Node.js", "REST API", "AI"],
     url: null,
+    thumbnail: "/projects/um-law.webp",
+    thumbnailAlt: "Mockup platform edukasi hukum UM",
   },
   {
     name: "ANDRACE",
     description:
-      "Mengelola dan memelihara website WordPress, termasuk konten, plugin, kinerja, dan infrastruktur server.",
+      "Pemeliharaan situs WordPress korporat di Jepang: konten, tema, plugin, performa, keamanan, dan infrastruktur AWS agar situs tetap stabil dan mudah dikelola.",
     stack: ["WordPress", "PHP", "AWS"],
     url: "https://andrace.jp",
+    thumbnail: "/projects/andrace.webp",
+    thumbnailAlt: "Mockup situs WordPress ANDRACE",
   },
 ];
 

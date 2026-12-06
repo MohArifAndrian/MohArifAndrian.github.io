@@ -8,6 +8,7 @@ import {
   surabayaProjects,
   type Project,
 } from "../data/profile";
+import { useLanguage } from "../i18n/LanguageProvider";
 import { useCopy } from "../i18n/useCopy";
 import type { UiCopy } from "../i18n/ui";
 import { Reveal } from "./Reveal";
@@ -33,6 +34,33 @@ function CaseNotes({ project, labels }: { project: Project; labels: UiCopy["work
   );
 }
 
+function ProjectThumbnail({ project }: { project: Project }) {
+  const { locale } = useLanguage();
+  if (!project.thumbnail) return null;
+  const alt =
+    locale === "en"
+      ? `Preview of ${project.name}`
+      : project.thumbnailAlt ?? `Pratinjau ${project.name}`;
+
+  return (
+    <div className="relative -mx-6 -mt-6 mb-5 overflow-hidden rounded-t-[1.5rem] md:-mx-7 md:-mt-7">
+      <img
+        src={project.thumbnail}
+        alt={alt}
+        width={960}
+        height={540}
+        className="aspect-video w-full object-cover object-[center_35%]"
+        loading="lazy"
+        decoding="async"
+      />
+      <div
+        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-night-2 via-night-2/20 to-transparent"
+        aria-hidden="true"
+      />
+    </div>
+  );
+}
+
 function Card({
   project,
   index,
@@ -46,6 +74,7 @@ function Card({
 }) {
   const inner = (
     <>
+      <ProjectThumbnail project={project} />
       <div className="flex items-start justify-between gap-3">
         <span className="text-xs font-bold text-gold">
           {String(index + 1).padStart(2, "0")}
@@ -67,8 +96,12 @@ function Card({
     </>
   );
 
-  const className =
-    "lift block h-full rounded-[1.5rem] bg-night-2 p-6 ring-1 ring-white/5 md:p-7";
+  const className = [
+    "lift block h-full overflow-hidden rounded-[1.5rem] bg-night-2 p-6 ring-1 ring-white/5 md:p-7",
+    project.featured ? "ring-gold/25" : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
 
   if (project.url) {
     return (
@@ -142,7 +175,7 @@ export function SelectedWork() {
           <p className="mb-4 text-center text-xs font-semibold uppercase tracking-[0.22em] text-gold/80">
             {labels.glodingMore}
           </p>
-          <ProjectList projects={glodingMore} />
+          <ProjectThumbnailList projects={glodingMore} />
         </Reveal>
 
         <Reveal className="mt-16">
@@ -168,7 +201,7 @@ export function SelectedWork() {
             ))}
           </div>
           <Reveal className="mt-5">
-            <ProjectList projects={sisi.slice(3)} />
+            <ProjectThumbnailList projects={sisi.slice(3)} />
           </Reveal>
         </div>
 
@@ -220,6 +253,85 @@ export function SelectedWork() {
         </div>
       </div>
     </section>
+  );
+}
+
+function ListThumbnail({ project }: { project: Project }) {
+  const { locale } = useLanguage();
+  const alt =
+    locale === "en"
+      ? `Preview of ${project.name}`
+      : project.thumbnailAlt ?? `Pratinjau ${project.name}`;
+
+  if (!project.thumbnail) {
+    return (
+      <div
+        className="flex aspect-video w-full items-center justify-center rounded-xl bg-night/80 text-xs font-bold uppercase tracking-wider text-gold/70 ring-1 ring-white/10 sm:w-44 md:w-52"
+        aria-hidden="true"
+      >
+        {project.name.slice(0, 12)}
+      </div>
+    );
+  }
+
+  return (
+    <div className="aspect-video w-full shrink-0 overflow-hidden rounded-xl ring-1 ring-white/10 sm:w-44 md:w-52">
+      <img
+        src={project.thumbnail}
+        alt={alt}
+        width={480}
+        height={270}
+        className="h-full w-full object-cover object-center"
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+  );
+}
+
+function ProjectThumbnailList({ projects }: { projects: Project[] }) {
+  return (
+    <ul className="divide-y divide-white/10 rounded-[1.5rem] bg-night-2 ring-1 ring-white/5">
+      {projects.map((project) => {
+        const body = (
+          <>
+            <ListThumbnail project={project} />
+            <div className="min-w-0 flex-1">
+              <span className="inline-flex items-center gap-2 text-lg font-extrabold">
+                {project.name}
+                {project.url ? <ArrowUpRight size={16} className="text-gold" /> : null}
+              </span>
+              <p className="mt-2 line-clamp-3 text-sm leading-6 text-muted">
+                {project.description}
+              </p>
+              <p className="mt-3 text-[11px] font-semibold uppercase tracking-[0.12em] text-gold/90">
+                {project.stack.join(" · ")}
+              </p>
+            </div>
+          </>
+        );
+
+        const className =
+          "flex flex-col gap-4 p-5 sm:flex-row sm:items-start sm:gap-6 lg:gap-8";
+
+        return (
+          <li key={project.name}>
+            {project.url ? (
+              <a
+                href={project.url}
+                target="_blank"
+                rel="noreferrer"
+                className={`${className} block transition-colors hover:bg-white/[0.03]`}
+              >
+                {body}
+              </a>
+            ) : (
+              <div className={className}>{body}</div>
+            )}
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 

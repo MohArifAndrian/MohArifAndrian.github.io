@@ -107,15 +107,15 @@ export const enProjects: Record<string, ProjectText> = {
   },
   SPORTIC: {
     description:
-      "A membership platform that brings registration, email verification, a member dashboard, and points management into one service. Members can register, complete verification, open the dashboard, and track points through the UI and a REST API that supports day-to-day operations. The goal is to keep membership data, verification status, and points in one place instead of several tools, so they are easier to monitor.",
+      "SPORTICS is a sports training and coaching platform that combines online and in-person sessions, connecting athletes and fitness users with professional trainers. Through the website and mobile apps, users can follow personalized workout plans, use video content for movement guidance, and get started via counseling. The web UI and JavaScript-based REST API support member registration, account verification, dashboards, and points and operational data so hybrid coaching services run as one integrated digital ecosystem.",
   },
   MAHASU: {
     description:
-      "A CRM for parent-skills training programs. The CRM and REST API organize participant data, program activity, and training information that were hard to monitor as a whole when scattered. Program teams can manage participants, activities, and related information in one backend and database-backed system, so training operations are more structured without changing the program’s focus on supporting parents.",
+      "MAHASU (kmahasu) is a parent skill-up course service in Japan that helps parents become the “admired parent” they aspire to be—understanding everyday parenting challenges, nurturing children’s potential, and applying communication and mutual-support skills at home. Through the website, families learn the program approach, follow practical content, and reach out when they need help. A backend CRM and REST API with a database organize participants, program activity, and course information so program teams can run the parenting service structurally from one system.",
   },
   SHASHUSHO: {
     description:
-      "Development and optimization of a handwriting course system so email handling, image processing, and operational services run more efficiently in one flow. Those parts used to run separately and slowed course operations. The system is built and tuned on Java, AWS, and Amazon SES so email communication, image processing, and course services are more integrated and easier to maintain for the operations team.",
+      "Shashusho is an online Japanese calligraphy (shodo) platform that connects teachers and learners across locations—a single online environment where people who want to teach and learn can meet. Teachers open classes and manage branches flexibly; learners find the right teacher and style, study on mobile devices, and get feedback via Zoom or messaging from beginner to advanced levels. Java on AWS, including Amazon SES and image processing, was optimized so email, assignment content, and course operations run as one integrated flow.",
   },
   OTSUKA: {
     description:
@@ -125,43 +125,45 @@ export const enProjects: Record<string, ProjectText> = {
     description:
       "Retail Customer Relationship Management (CRM) for Semen Indonesia Group, delivered as an internal system. It was built on PHP and Oracle so retail customer data and sales processes can be managed centrally at group level. Retail customer management needed to be standardized across operating units. The system helps teams record, monitor, and manage customers and retail flows in one consistent internal platform for SMIG operations.",
   },
-  "MSC — PT Solusi Bangun Indonesia": {
+  "MSC — PT SBI": {
     description:
-      "A Marketing & Supply Chain (MSC) system for PT Solusi Bangun Indonesia on PHP and Oracle. This internal application unifies marketing and supply-chain processes so operational data is easier to manage and monitor. Marketing and supply flows that used to run separately can be viewed in one integrated service. MSC supports the company’s operations in tracking marketing activity, distribution, and related supply-chain data in a structured way.",
+      "A Marketing & Supply Chain (MSC) system for PT Solusi Bangun Indonesia (PT SBI) on PHP and Oracle. This internal application unifies marketing and supply-chain processes so operational data is easier to manage and monitor. Marketing and supply flows that used to run separately can be viewed in one integrated service. MSC supports the company’s operations in tracking marketing activity, distribution, and related supply-chain data in a structured way.",
   },
   "E-DEMS": {
     description:
       "Electronic Design Engineering Management Systems (E-DEMS) for SMIG Jasa services, implemented on PHP and Oracle. This internal system documents engineering and design work electronically so documents and processes are easier to trace. Engineering teams can manage design documents, workflows, and related processes in one platform instead of scattered records. E-DEMS centralizes engineering design documentation for SMIG Jasa operations.",
   },
   "Quality Management": {
-    description: "Quality Management feature development on the SMIG Jasa system.",
+    description:
+      "Quality Management features on the SMIG Jasa system. Supports recording, monitoring, and quality-control workflows for engineering services on PHP and Oracle.",
   },
   "Solusi Anggaran PTPN VI": {
-    description: "Budget solution optimization for PT Perkebunan Nusantara VI.",
+    description:
+      "Budget solution optimization for PT Perkebunan Nusantara VI. Internal PHP and Oracle system for structured plantation budget planning, monitoring, and reporting.",
   },
   JHIA: {
     description:
-      "An integrated system for handicraft and handwriting course operations, covering participant data, course administration, and centralized business processes.",
+      "Integrated operations for handicraft and handwriting courses in Japan. Participant data, class administration, and business processes in one Java app with JSF, PrimeFaces, and MySQL.",
   },
   AMIMONO: {
     description:
-      "A CMS for handwriting course programs with e-commerce, so content, course information, and transactions can be managed in one place.",
+      "Japanese knitting web magazine: articles, community, reader works, and a yarn database. WordPress CMS for editorial publishing tied to the Nihon Vogue ecosystem.",
   },
   "ROCK CHOCOLATE": {
     description:
-      "A CMS for orders and shipping, including document reading, AI-assisted product matching, and monitoring the operational flow in one system.",
+      "Internal CMS for chocolate orders and shipping in Japan. Document reading, AI product matching, and operations monitoring in one Node.js, React, Redis, and OpenAI flow.",
   },
   LIFECARE: {
     description:
-      "A web app and CMS for parent-support services, focused on content, service information, and operational data through an integrated backend.",
+      "Web app and CMS for elderly care on the jijity platform. Care education content, service information, and operational data through an integrated backend.",
   },
   UM: {
     description:
-      "A Japanese law education platform for exams and legal questions, with a React CMS and Node.js REST API. It manages guides, news, and cases, plus AI analysis for multiple-choice, short-answer, and essay questions, including similar historical-question search.",
+      "Japanese law exam and practice platform. React CMS and Node.js API with content banks, news, and AI analysis for question types and historical similarity.",
   },
   ANDRACE: {
     description:
-      "Maintained a WordPress site, including content, plugins, performance, and server infrastructure.",
+      "Corporate WordPress maintenance in Japan: content, themes, plugins, performance, security, and AWS hosting for a stable, manageable site.",
   },
   "E-Monitoring Project": {
     description: "An app to support project monitoring and administration inside the department.",
