@@ -195,6 +195,7 @@ function courseGroups(copy: UiCopy["transcript"]) {
 export function TranscriptPage() {
   const { locale, ui, education } = useCopy();
   const copy = ui.transcript;
+  const eduLabels = ui.education;
 
   useEffect(() => {
     const previous = document.title;
@@ -214,11 +215,33 @@ export function TranscriptPage() {
         <div className="mt-8">
           <SectionHeading kicker={copy.kicker} title={copy.title} highlight={copy.highlight} />
         </div>
-        <p className="mx-auto -mt-6 mb-8 max-w-2xl text-center text-sm leading-6 text-muted">
+        <p className="mx-auto -mt-6 mb-6 max-w-2xl text-center text-sm leading-6 text-muted">
           {education.faculty}
           <span className="mx-2 text-gold">·</span>
           {education.program}
         </p>
+        <section
+          aria-label={`${eduLabels.gpaLabel}, ${eduLabels.predicateLabel}`}
+          className="mb-8 grid gap-4 sm:grid-cols-2"
+        >
+          <article className="rounded-[1.5rem] bg-night-2 p-6 text-center ring-1 ring-white/5 sm:p-7">
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gold">
+              {eduLabels.gpaLabel}
+            </p>
+            <p className="mt-3 text-4xl font-extrabold tabular-nums text-white md:text-5xl">
+              {education.gpa}
+            </p>
+            <p className="mt-2 text-sm text-muted">
+              {transcriptSksTotal} {copy.sks}
+            </p>
+          </article>
+          <article className="rounded-[1.5rem] bg-night-2 p-6 text-center ring-1 ring-white/5 sm:p-7">
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gold">
+              {eduLabels.predicateLabel}
+            </p>
+            <p className="mt-3 text-3xl font-extrabold text-gold md:text-4xl">{education.predicate}</p>
+          </article>
+        </section>
         <SksShare copy={copy} />
         <div className="overflow-hidden rounded-[1.5rem] bg-night-2 ring-1 ring-white/5">
           <table className="w-full text-left">

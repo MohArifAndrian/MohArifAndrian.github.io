@@ -276,6 +276,7 @@ export const enProjects: Record<string, ProjectText> = {
 export const enEducation = {
   faculty: "Faculty of Computer Science (FILKOM)",
   program: "B.Ed. in Information Technology Education",
+  predicate: "Cum laude",
 };
 
 export const enTeaching = {
