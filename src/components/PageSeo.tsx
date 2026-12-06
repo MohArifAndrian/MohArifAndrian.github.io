@@ -20,6 +20,7 @@ export function PageSeo() {
       applySeo({
         title: ui.transcript.documentTitle,
         description: ui.transcript.metaDescription,
+        keywords: ui.metaKeywords,
         path: "/transkrip",
       });
       return;
@@ -30,6 +31,7 @@ export function PageSeo() {
       applySeo({
         title: ui.nonAcademic.documentTitle,
         description: ui.nonAcademic.metaDescription,
+        keywords: ui.metaKeywords,
         path: "/transkrip-non-akademik",
       });
       return;
@@ -38,6 +40,7 @@ export function PageSeo() {
     applySeo({
       title: ui.documentTitle,
       description: ui.metaDescription,
+      keywords: ui.metaKeywords,
       path: "/",
     });
     applyPersonJsonLd();

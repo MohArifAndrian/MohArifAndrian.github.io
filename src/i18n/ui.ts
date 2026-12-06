@@ -12,7 +12,9 @@ export const ui = {
     english: "English",
     documentTitle: "Moh. Arif Andrian — Software Engineer",
     metaDescription:
-      "Moh. Arif Andrian, software engineer dan backend developer. Integrasi sistem, infrastruktur cloud, dan konsultan IT.",
+      "Moh. Arif Andrian, software engineer dan backend developer berpengalaman 7+ tahun. Portofolio, integrasi sistem, API, cloud infrastructure, dan konsultan IT.",
+    metaKeywords:
+      "Moh Arif Andrian, software engineer, backend developer, portofolio, integrasi sistem, API, cloud, konsultan IT, Indonesia",
     nav: {
       home: "Beranda",
       about: "Tentang",
@@ -168,7 +170,9 @@ export const ui = {
     english: "English",
     documentTitle: "Moh. Arif Andrian — Software Engineer",
     metaDescription:
-      "Moh. Arif Andrian, software engineer and backend developer. System integration, cloud infrastructure, and IT consulting.",
+      "Moh. Arif Andrian, software engineer and backend developer with 7+ years of experience. Portfolio, system integration, APIs, cloud infrastructure, and IT consulting.",
+    metaKeywords:
+      "Moh Arif Andrian, software engineer, backend developer, portfolio, system integration, API, cloud, IT consultant, Indonesia",
     nav: {
       home: "Home",
       about: "About",

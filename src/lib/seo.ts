@@ -3,6 +3,7 @@ import { absoluteUrl, siteImageUrl, sitePerson, SITE_ORIGIN } from "../config/si
 export type SeoInput = {
   title: string;
   description: string;
+  keywords?: string;
   path?: string;
   image?: string;
   noIndex?: boolean;
@@ -32,20 +33,29 @@ function upsertLink(rel: string, href: string) {
 }
 
 function upsertRobots(noIndex: boolean) {
-  if (noIndex) {
-    upsertMeta("name", "robots", "noindex, nofollow");
-    return;
-  }
-  const element = document.querySelector<HTMLMetaElement>('meta[name="robots"]');
-  element?.remove();
+  upsertMeta(
+    "name",
+    "robots",
+    noIndex ? "noindex, nofollow" : "index, follow, max-image-preview:large",
+  );
 }
 
-export function applySeo({ title, description, path = "/", image, noIndex = false }: SeoInput) {
+export function applySeo({
+  title,
+  description,
+  keywords,
+  path = "/",
+  image,
+  noIndex = false,
+}: SeoInput) {
   const url = absoluteUrl(path);
   const imageUrl = image ?? siteImageUrl();
 
   document.title = title;
   upsertMeta("name", "description", description);
+  if (keywords) upsertMeta("name", "keywords", keywords);
+  upsertMeta("name", "author", sitePerson.name);
+  upsertMeta("name", "publisher", sitePerson.name);
   upsertLink("canonical", url);
 
   upsertMeta("property", "og:type", "website");
@@ -83,6 +93,7 @@ export function applyPersonJsonLd() {
         name: sitePerson.name,
         description: document.querySelector<HTMLMetaElement>('meta[name="description"]')?.content ?? "",
         inLanguage: ["id", "en"],
+        publisher: { "@id": `${SITE_ORIGIN}/#person` },
       },
       {
         "@type": "Person",
