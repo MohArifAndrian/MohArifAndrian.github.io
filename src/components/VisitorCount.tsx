@@ -8,9 +8,9 @@ const counterWorkspace = import.meta.env.VITE_COUNTERAPI_WORKSPACE as string | u
 const counterName = import.meta.env.VITE_COUNTERAPI_COUNTER as string | undefined;
 
 function siteHitsId() {
-  if (typeof window === "undefined") return "mas-andrian.github.io";
+  if (typeof window === "undefined") return "moharifandrian.github.io";
   const host = window.location.hostname;
-  return host === "localhost" || host === "127.0.0.1" ? "mas-andrian.github.io" : host;
+  return host === "localhost" || host === "127.0.0.1" ? "moharifandrian.github.io" : host;
 }
 
 function parseHitsFromSvg(svg: string): number | null {

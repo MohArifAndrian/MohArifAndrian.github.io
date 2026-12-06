@@ -10,6 +10,7 @@ export const ui = {
     language: "Bahasa",
     indonesia: "Indonesia",
     english: "English",
+    documentTitle: "Moh. Arif Andrian — Software Engineer",
     metaDescription:
       "Moh. Arif Andrian, software engineer dan backend developer. Integrasi sistem, infrastruktur cloud, dan konsultan IT.",
     nav: {
@@ -73,6 +74,8 @@ export const ui = {
     },
     transcript: {
       documentTitle: "Transkrip Akademik — Moh. Arif Andrian",
+      metaDescription:
+        "Transkrip akademik Moh. Arif Andrian, S1 Pendidikan Teknologi Informasi Universitas Brawijaya — IPK cumlaude dan ringkasan SKS per kategori.",
       back: "Kembali",
       kicker: "Universitas Brawijaya",
       title: "Transkrip",
@@ -91,6 +94,8 @@ export const ui = {
     },
     nonAcademic: {
       documentTitle: "Transkrip Non-Akademik — Moh. Arif Andrian",
+      metaDescription:
+        "Transkrip non-akademik Moh. Arif Andrian — kegiatan kemahasiswaan, organisasi, dan poin aktivitas di Universitas Brawijaya.",
       back: "Kembali",
       kicker: "Universitas Brawijaya",
       title: "Transkrip",
@@ -161,6 +166,7 @@ export const ui = {
     language: "Language",
     indonesia: "Indonesia",
     english: "English",
+    documentTitle: "Moh. Arif Andrian — Software Engineer",
     metaDescription:
       "Moh. Arif Andrian, software engineer and backend developer. System integration, cloud infrastructure, and IT consulting.",
     nav: {
@@ -224,6 +230,8 @@ export const ui = {
     },
     transcript: {
       documentTitle: "Academic Transcript — Moh. Arif Andrian",
+      metaDescription:
+        "Academic transcript of Moh. Arif Andrian, Brawijaya University (Informatics Education) — cum laude GPA and credits by category.",
       back: "Back",
       kicker: "Universitas Brawijaya",
       title: "Academic",
@@ -242,6 +250,8 @@ export const ui = {
     },
     nonAcademic: {
       documentTitle: "Non-academic Transcript — Moh. Arif Andrian",
+      metaDescription:
+        "Non-academic transcript of Moh. Arif Andrian — student activities, organizations, and activity points at Brawijaya University.",
       back: "Back",
       kicker: "Universitas Brawijaya",
       title: "Non-academic",

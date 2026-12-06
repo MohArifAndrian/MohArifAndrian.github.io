@@ -198,13 +198,8 @@ export function TranscriptPage() {
   const eduLabels = ui.education;
 
   useEffect(() => {
-    const previous = document.title;
-    document.title = copy.documentTitle;
     window.scrollTo(0, 0);
-    return () => {
-      document.title = previous;
-    };
-  }, [copy.documentTitle]);
+  }, []);
 
   return (
     <main id="transkrip" className="px-5 pb-16 pt-28 lg:px-8 lg:pb-24">

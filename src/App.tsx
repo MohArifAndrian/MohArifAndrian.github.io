@@ -11,6 +11,7 @@ import { Services } from "./components/Services";
 import { Skills } from "./components/Skills";
 import { NonAcademicPage } from "./components/NonAcademicPage";
 import { TranscriptPage } from "./components/TranscriptPage";
+import { PageSeo } from "./components/PageSeo";
 import { navItems } from "./data/profile";
 import { useCopy } from "./i18n/useCopy";
 import { useActiveSection } from "./hooks/useActiveSection";
@@ -31,6 +32,7 @@ export default function App() {
   if (transcript || nonAcademic) {
     return (
       <div className="min-h-screen bg-night text-white">
+        <PageSeo />
         <GoldCursor />
         <a
           href={nonAcademic ? "#non-akademik" : "#transkrip"}
@@ -49,6 +51,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-night text-white">
+      <PageSeo />
       <GoldCursor />
       <a
         href="#home"

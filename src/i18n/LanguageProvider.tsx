@@ -6,9 +6,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { ui } from "./ui";
 import {
-  applyDocumentLocale,
   localeFromBrowser,
   localeFromIp,
   readStoredLocale,
@@ -29,10 +27,6 @@ function initialLocale(): Locale {
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [locale, setLocaleState] = useState<Locale>(initialLocale);
-
-  useEffect(() => {
-    applyDocumentLocale(locale, ui[locale].metaDescription);
-  }, [locale]);
 
   useEffect(() => {
     if (readStoredLocale()) return;
