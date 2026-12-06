@@ -3,6 +3,7 @@ import type { FormEvent } from "react";
 import { useCopy } from "../i18n/useCopy";
 import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
+import { VisitorCount } from "./VisitorCount";
 
 export function Contact() {
   const { ui, profile } = useCopy();
@@ -28,8 +29,8 @@ export function Contact() {
             highlight={ui.contact.highlight}
           />
         </Reveal>
-        <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr]">
-          <Reveal>
+        <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-stretch">
+          <Reveal className="flex flex-col gap-4">
             <div className="rounded-[1.6rem] bg-night-2 p-7 ring-1 ring-white/5">
               <p className="text-sm leading-7 text-muted">{ui.contact.intro}</p>
               <ul className="mt-6 space-y-4 text-sm">
@@ -94,9 +95,13 @@ export function Contact() {
                 </li>
               </ul>
             </div>
+            <VisitorCount />
           </Reveal>
-          <Reveal delay={80}>
-            <form onSubmit={onSubmit} className="grid gap-4 rounded-[1.6rem] bg-night-2 p-7 ring-1 ring-white/5">
+          <Reveal delay={80} className="flex flex-col">
+            <form
+              onSubmit={onSubmit}
+              className="flex min-h-full flex-1 flex-col gap-4 rounded-[1.6rem] bg-night-2 p-7 ring-1 ring-white/5"
+            >
               <div className="grid gap-4 sm:grid-cols-2">
                 <label className="grid gap-2 text-sm font-semibold">
                   {ui.contact.name}
@@ -117,11 +122,16 @@ export function Contact() {
                 {ui.contact.subject}
                 <input name="subject" required className="site-input font-medium" />
               </label>
-              <label className="grid gap-2 text-sm font-semibold">
+              <label className="flex min-h-[12rem] flex-1 flex-col gap-2 text-sm font-semibold lg:min-h-0">
                 {ui.contact.message}
-                <textarea name="message" required rows={5} className="site-input resize-none font-medium" />
+                <textarea
+                  name="message"
+                  required
+                  rows={8}
+                  className="site-input min-h-[12rem] flex-1 resize-none font-medium lg:min-h-[14rem]"
+                />
               </label>
-              <button type="submit" className="gold-btn w-full py-3 text-sm sm:w-auto sm:px-6">
+              <button type="submit" className="gold-btn mt-auto w-full shrink-0 py-3 text-sm sm:w-auto sm:px-6">
                 {ui.contact.send}
                 <Send size={15} />
               </button>

@@ -140,6 +140,9 @@ export const ui = {
       send: "Kirim Pesan",
       defaultSubject: "Halo",
       from: "Dari",
+      visitorsLabel: "Total pengunjung",
+      visitorsNote: "Perkiraan kunjungan situs; dihitung sekali per sesi browser.",
+      visitorsUnavailable: "—",
     },
     stats: {
       experience: "Tahun pengalaman",
@@ -287,6 +290,9 @@ export const ui = {
       send: "Send message",
       defaultSubject: "Hello",
       from: "From",
+      visitorsLabel: "Total visitors",
+      visitorsNote: "Approximate site visits; counted once per browser session.",
+      visitorsUnavailable: "—",
     },
     stats: {
       experience: "Years of experience",
