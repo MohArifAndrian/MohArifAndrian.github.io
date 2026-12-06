@@ -99,67 +99,27 @@ export type ProjectText = {
 export const enProjects: Record<string, ProjectText> = {
   TONOOKASHOTEN: {
     description:
-      "Reads order documents with AI and OCR, then matches product data into the system automatically.",
-    caseStudy: {
-      problem:
-        "Order processing still depended on reading documents by hand, so product matching was slow and error-prone.",
-      contribution:
-        "Built an OCR and AI flow to extract document data and match it to the catalog automatically.",
-      outcome: "Orders enter the system faster, with more consistent product data.",
-    },
+      "A system that processes orders by reading documents with OCR and AI, then automatically matches product data to the catalog. Order matching used to depend on manual reading, which was slow and error-prone. The flow extracts information from order documents, maps it to product records, and enters it into the system so orders can be handled faster with more consistent product data in one platform.",
   },
   "DRAMATIC CAREERS": {
     description:
-      "A job and internship search app for professionals, with Google authentication so users do not need a new account.",
-    caseStudy: {
-      problem:
-        "Job and internship search stalled when users had to create a new account first.",
-      contribution:
-        "Built a web career platform with Google OAuth and API integration on GCP.",
-      outcome: "Users can sign in and browse openings without registering again.",
-    },
+      "A web app for professionals to search jobs and internships. Users sign in with Google OAuth so they do not need to create a new account first, which often blocked the search flow. The platform integrates authentication and API services on Google Cloud Platform so listings and sign-in can be accessed after login, with a simpler experience for job and internship seekers.",
   },
   SPORTIC: {
     description:
-      "A membership platform with registration, email verification, a dashboard, and points management.",
-    caseStudy: {
-      problem:
-        "Membership, verification, and points still needed to live in one place to be easy to monitor.",
-      contribution:
-        "Built registration, email verification, a dashboard, and a REST API for points management.",
-      outcome: "Members can register, open the dashboard, and track points in one platform.",
-    },
+      "A membership platform that brings registration, email verification, a member dashboard, and points management into one service. Members can register, complete verification, open the dashboard, and track points through the UI and a REST API that supports day-to-day operations. The goal is to keep membership data, verification status, and points in one place instead of several tools, so they are easier to monitor.",
   },
   MAHASU: {
-    description: "A CRM for parent-skills training programs.",
-    caseStudy: {
-      problem:
-        "Participant data, program activity, and training information were still scattered, so the program was hard to monitor as a whole.",
-      contribution:
-        "Built a CRM and REST API to organize participant data, program activity, and related information in a structured way.",
-      outcome: "Participant data and training activity can be managed in one system.",
-    },
+    description:
+      "A CRM for parent-skills training programs. The CRM and REST API organize participant data, program activity, and training information that were hard to monitor as a whole when scattered. Program teams can manage participants, activities, and related information in one backend and database-backed system, so training operations are more structured without changing the program’s focus on supporting parents.",
   },
   SHASHUSHO: {
     description:
-      "Optimized a handwriting course system so email, image processing, and services run more efficiently.",
-    caseStudy: {
-      problem:
-        "Course operations stalled when email, image processing, and services ran separately.",
-      contribution:
-        "Optimized the course system on Java, AWS, and Amazon SES so the service flow is more integrated.",
-      outcome: "Email, images, and course services became more efficient.",
-    },
+      "Development and optimization of a handwriting course system so email handling, image processing, and operational services run more efficiently in one flow. Those parts used to run separately and slowed course operations. The system is built and tuned on Java, AWS, and Amazon SES so email communication, image processing, and course services are more integrated and easier to maintain for the operations team.",
   },
   OTSUKA: {
     description:
-      "A digital health app integrated with Docomo, with an AI avatar for checkups, physical exams, exercise, meal and health advice, and improvement programs.",
-    caseStudy: {
-      problem: "Users needed digital health coaching connected to the Docomo ecosystem.",
-      contribution:
-        "Built a Node.js REST API and React/Next.js frontend, including checkup, exercise, meal advice, and AI avatar flows.",
-      outcome: "Health checkups and improvement programs can be accessed in one app.",
-    },
+      "A digital health app integrated with the Docomo ecosystem, with a Node.js REST API and React and Next.js front ends. It includes health checkups, physical exams, exercise, meal and health advice, improvement programs, and an AI avatar to guide users. The work brings those flows into one application so users can access digital health coaching without moving between separate services.",
   },
   "CRM Retail SMIG": {
     description:

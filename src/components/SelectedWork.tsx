@@ -37,10 +37,12 @@ function Card({
   project,
   index,
   labels,
+  showCaseStudy = true,
 }: {
   project: Project;
   index: number;
   labels: UiCopy["work"];
+  showCaseStudy?: boolean;
 }) {
   const inner = (
     <>
@@ -58,9 +60,9 @@ function Card({
       </div>
       <h3 className="mt-5 text-xl font-extrabold">{project.name}</h3>
       <p className="mt-3 text-sm leading-6 text-muted">{project.description}</p>
-      <CaseNotes project={project} labels={labels} />
+      {showCaseStudy ? <CaseNotes project={project} labels={labels} /> : null}
       <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.14em] text-gold/90">
-        {project.stack.slice(0, 4).join(" · ")}
+        {project.stack.join(" · ")}
       </p>
     </>
   );
@@ -132,7 +134,7 @@ export function SelectedWork() {
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {gloding.map((project, index) => (
             <Reveal key={project.name} delay={index * 50}>
-              <Card project={project} index={index} labels={labels} />
+              <Card project={project} index={index} labels={labels} showCaseStudy={false} />
             </Reveal>
           ))}
         </div>

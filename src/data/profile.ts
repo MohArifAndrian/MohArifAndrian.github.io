@@ -275,93 +275,45 @@ export const glodingProjects: Project[] = [
   {
     name: "TONOOKASHOTEN",
     description:
-      "Membaca dokumen pesanan dengan AI dan OCR, kemudian mencocokkan data produk secara otomatis ke dalam sistem.",
+      "Sistem untuk memproses pesanan lewat pembacaan dokumen dengan OCR dan AI, lalu mencocokkan data produk ke katalog secara otomatis. Sebelumnya pencocokan masih mengandalkan pembacaan manual, sehingga lambat dan rentan salah. Alurnya mengekstrak informasi dari dokumen pesanan, memetakannya ke data produk, dan memasukkannya ke sistem agar pesanan dapat ditangani lebih cepat dengan data yang lebih konsisten dalam satu platform.",
     stack: ["Node.js", "React.js", "AWS", "OpenAI", "Gemini"],
     url: "https://tonookashoten.com",
     featured: true,
-    caseStudy: {
-      problem:
-        "Pemrosesan pesanan masih bergantung pada pembacaan dokumen secara manual, sehingga pencocokan produk lambat dan rentan kesalahan.",
-      contribution:
-        "Membangun alur OCR dan AI untuk mengekstrak data dokumen lalu mencocokkannya ke katalog secara otomatis.",
-      outcome:
-        "Pesanan dapat masuk ke sistem lebih cepat, dengan data produk yang lebih konsisten.",
-    },
   },
   {
     name: "DRAMATIC CAREERS",
     description:
-      "Aplikasi pencarian kerja dan magang untuk kebutuhan profesional, dengan autentikasi Google agar pengguna tidak perlu membuat akun baru.",
+      "Aplikasi web untuk mencari pekerjaan dan magang bagi profesional. Pengguna masuk dengan Google OAuth sehingga tidak perlu membuat akun baru terlebih dahulu, yang sering menghambat proses pencarian. Platform ini mengintegrasikan autentikasi dan layanan API di Google Cloud Platform agar lowongan dan alur masuk dapat diakses setelah login, dengan pengalaman yang lebih sederhana bagi pencari kerja dan magang.",
     stack: ["Google OAuth", "GCP", "API"],
     url: "https://dramatic.careers",
-    caseStudy: {
-      problem:
-        "Proses pencarian kerja dan magang masih terhambat jika pengguna harus membuat akun baru terlebih dahulu.",
-      contribution:
-        "Mengembangkan platform karier berbasis web dengan autentikasi Google OAuth dan integrasi API di GCP.",
-      outcome:
-        "Pengguna dapat masuk dan mengakses lowongan tanpa mendaftar ulang.",
-    },
   },
   {
     name: "SPORTIC",
     description:
-      "Platform keanggotaan dengan registrasi, verifikasi email, dasbor, dan pengelolaan poin.",
+      "Platform keanggotaan yang menyatukan registrasi, verifikasi email, dasbor anggota, dan pengelolaan poin dalam satu layanan. Anggota dapat mendaftar, menyelesaikan verifikasi, masuk ke dasbor, serta memantau poin melalui antarmuka dan REST API yang mendukung operasional harian. Tujuannya agar data keanggotaan, status verifikasi, dan poin tidak tersebar di beberapa alat, melainkan dapat dipantau dari satu tempat.",
     stack: ["JavaScript", "REST API"],
     url: "https://sportic.pro",
-    caseStudy: {
-      problem:
-        "Pengelolaan keanggotaan, verifikasi, dan poin masih perlu disatukan agar mudah dipantau.",
-      contribution:
-        "Membangun alur registrasi, verifikasi email, dasbor, dan REST API untuk pengelolaan poin.",
-      outcome:
-        "Anggota dapat mendaftar, masuk ke dasbor, dan memantau poin dalam satu platform.",
-    },
   },
   {
     name: "MAHASU",
     description:
-      "Sistem CRM untuk program pelatihan peningkatan keterampilan orang tua.",
+      "Sistem CRM untuk program pelatihan peningkatan keterampilan orang tua. CRM dan REST API menata data peserta, aktivitas program, dan informasi pelatihan yang sebelumnya sulit dipantau secara utuh karena tersebar. Tim program dapat mengelola peserta, aktivitas, dan informasi terkait dalam satu sistem berbasis backend dan basis data, sehingga operasional pelatihan lebih terstruktur tanpa mengubah sifat program sebagai layanan untuk orang tua.",
     stack: ["CRM", "Backend Development", "REST API", "Database"],
     url: "https://parents.kmahasu.com/",
-    caseStudy: {
-      problem:
-        "Data peserta, aktivitas program, dan informasi pelatihan masih tersebar, sehingga program sulit dipantau secara utuh.",
-      contribution:
-        "Mengembangkan CRM dan REST API untuk menata data peserta, aktivitas program, dan informasi terkait secara terstruktur.",
-      outcome:
-        "Data peserta dan aktivitas program pelatihan dapat dikelola dalam satu sistem.",
-    },
   },
   {
     name: "SHASHUSHO",
     description:
-      "Optimalisasi sistem kursus penulisan tangan agar pengelolaan email, pemrosesan gambar, dan layanan berjalan lebih efisien.",
+      "Pengembangan dan optimalisasi sistem kursus penulisan tangan agar pengelolaan email, pemrosesan gambar, dan layanan operasional berjalan lebih efisien dalam satu alur. Sebelumnya bagian-bagian itu berjalan terpisah dan menghambat operasional kursus. Sistem dibangun dan disesuaikan pada Java, AWS, dan Amazon SES supaya komunikasi email, pemrosesan gambar, dan layanan kursus lebih terintegrasi dan lebih mudah dipelihara untuk tim operasional.",
     stack: ["Java", "AWS", "SES"],
     url: "http://shashusho.com/",
-    caseStudy: {
-      problem:
-        "Operasional kursus terhambat ketika email, pemrosesan gambar, dan layanan berjalan terpisah.",
-      contribution:
-        "Mengoptimalkan sistem kursus pada Java, AWS, dan Amazon SES agar alur layanan lebih terintegrasi.",
-      outcome:
-        "Pengelolaan email, gambar, dan layanan kursus menjadi lebih efisien.",
-    },
   },
   {
     name: "OTSUKA",
     description:
-      "Aplikasi kesehatan digital yang terintegrasi dengan Docomo, dilengkapi avatar AI untuk pemeriksaan kesehatan, pemeriksaan fisik, latihan, saran makan dan kesehatan, serta program perbaikan kesehatan.",
+      "Aplikasi kesehatan digital yang terintegrasi dengan ekosistem Docomo, dengan REST API pada Node.js dan antarmuka React serta Next.js. Fitur mencakup pemeriksaan kesehatan, pemeriksaan fisik, latihan, saran makan dan kesehatan, program perbaikan, serta avatar AI sebagai pendamping pengguna. Pengembangan ini menyatukan alur tersebut dalam satu aplikasi agar pengguna dapat mengakses pendampingan kesehatan digital tanpa berpindah antar layanan yang terpisah.",
     stack: ["Node.js", "React.js", "Next.js", "REST API"],
     url: "http://olc.training/",
-    caseStudy: {
-      problem:
-        "Pengguna membutuhkan pendampingan kesehatan digital yang terhubung dengan ekosistem Docomo.",
-      contribution:
-        "Mengembangkan REST API Node.js dan frontend React/Next.js, termasuk alur pemeriksaan, latihan, saran makan, dan avatar AI.",
-      outcome:
-        "Pemeriksaan kesehatan dan program perbaikan dapat diakses dalam satu aplikasi.",
-    },
   },
 ];
 
