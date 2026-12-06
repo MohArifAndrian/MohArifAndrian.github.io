@@ -141,7 +141,8 @@ export const ui = {
       defaultSubject: "Halo",
       from: "Dari",
       visitorsLabel: "Total pengunjung",
-      visitorsNote: "Perkiraan kunjungan situs; dihitung sekali per sesi browser.",
+      visitorsNote:
+        "Perkiraan jumlah kunjungan ke situs ini; dihitung sekali per kunjungan baru (perangkat atau tab browser).",
       visitorsUnavailable: "—",
     },
     stats: {
@@ -291,7 +292,8 @@ export const ui = {
       defaultSubject: "Hello",
       from: "From",
       visitorsLabel: "Total visitors",
-      visitorsNote: "Approximate site visits; counted once per browser session.",
+      visitorsNote:
+        "Approximate number of visits to this site; each new visit is counted once per device or browser tab.",
       visitorsUnavailable: "—",
     },
     stats: {
